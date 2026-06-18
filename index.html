@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Wegmarke - GPS Hiking & Waypoint Share Previews</title>
+  <meta name="description" content="View shared hiking tours and custom waypoint markers created with Wegmarke. Follow coordinates, check elevation profiles, and open in app.">
+  
+  <!-- Open Graph Tags -->
+  <meta property="og:title" content="Wegmarke - GPS Hiking & Waypoint Tracker">
+  <meta property="og:description" content="Explore beautiful trails, summits, and custom waypoint markers shared by the outdoor community using Wegmarke.">
+  <meta property="og:image" content="assets/images/og-index.png">
+  <meta property="og:url" content="https://share.wegmarke.app/index.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Wegmarke Previews">
+  
+  <!-- Styling and Fonts -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <div class="container">
+    
+    <!-- App Header -->
+    <header class="app-header">
+      <!-- Inline representation of the SVG logo to keep it fast & stylized -->
+      <div class="app-logo">
+        <svg viewBox="0 0 100 100" width="36" height="36" style="display:block;">
+          <defs>
+            <linearGradient id="forestGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#2E7D32" />
+              <stop offset="100%" stop-color="#1B5E20" />
+            </linearGradient>
+            <linearGradient id="trailGrad2" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#81C784" />
+              <stop offset="100%" stop-color="#A5D6A7" />
+            </linearGradient>
+          </defs>
+          <circle cx="50" cy="50" r="46" fill="none" stroke="url(#forestGrad2)" stroke-width="3" />
+          <path d="M 22 70 L 42 35 L 56 60 L 46 70 Z" fill="url(#forestGrad2)" opacity="0.85" />
+          <path d="M 44 70 L 62 25 L 82 70 Z" fill="url(#forestGrad2)" />
+          <path d="M 50 82 C 42 80, 36 74, 46 66 C 56 58, 62 50, 54 44 C 50 42, 45 44, 42 46" fill="none" stroke="url(#trailGrad2)" stroke-width="5" stroke-linecap="round" />
+          <g transform="translate(42, 38) scale(0.7)">
+            <path d="M 0 -8 C -5 -8, -9 -4, -9 1 C -9 7, 0 16, 0 16 C 0 16, 9 7, 9 1 C 9 -4, 5 -8, 0 -8 Z" fill="#E53935" />
+            <circle cx="0" cy="0" r="3.5" fill="#FFFFFF" />
+          </g>
+        </svg>
+      </div>
+      <span class="app-name">Wegmarke</span>
+    </header>
+    
+    <div class="app-tagline">Outdoor Share Previews Portal</div>
+
+    <!-- Intro Card -->
+    <div class="card">
+      <div class="media-container">
+        <img src="assets/images/og-index.png" alt="Wegmarke Hiking" class="media-image">
+        <span class="badge">Wegmarke App</span>
+      </div>
+      <div class="card-body">
+        <div class="title-section" style="text-align: center;">
+          <h2 class="item-title">Public Tour & Waypoint Previews</h2>
+          <p class="description-text">
+            Welcome to the Wegmarke share previews portal. Here, you can view demo and shared outdoor activities tracking profiles. Wegmarke is a lightweight GPS Hiking tracker app that lets you trace your routes, pin scenic waypoints, and easily share them with friends.
+          </p>
+        </div>
+        
+        <div class="btn-group">
+          <button class="btn btn-primary" onclick="window.location.href='#samples'">View Shared Samples</button>
+          <button class="btn btn-secondary" onclick="alert('Wegmarke App download page coming soon!')">Get Wegmarke App</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Samples Section -->
+    <h3 class="section-subtitle" id="samples" style="margin-top: 32px; border-bottom: 2px solid var(--border); padding-bottom: 8px;">Shared Previews Showcase</h3>
+    
+    <div class="showcase-grid">
+      <!-- Tour Card -->
+      <div class="showcase-card" onclick="window.location.href='tours/sample-black-forest.html'">
+        <div class="showcase-icon">🥾</div>
+        <div class="showcase-title">Shared Tour</div>
+        <div class="showcase-desc">
+          A gorgeous 12.4 km hike through the Black Forest, including a custom elevation profile map, stats, and markers list.
+        </div>
+        <div class="showcase-link">Explore Tour</div>
+      </div>
+      
+      <!-- Waypoint Card -->
+      <div class="showcase-card" onclick="window.location.href='waypoints/sample-viewpoint.html'">
+        <div class="showcase-icon">📍</div>
+        <div class="showcase-title">Shared Waypoint</div>
+        <div class="showcase-desc">
+          A panoramic peak waypoint marker with GPS coordinates, elevation details, and landscape scenery.
+        </div>
+        <div class="showcase-link">View Waypoint</div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer-text">
+      &copy; 2026 Wegmarke. All rights reserved. Created for premium hiking share links.
+    </footer>
+
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
