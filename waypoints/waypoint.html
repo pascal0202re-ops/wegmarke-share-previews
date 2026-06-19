@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Wegpunkt - Wegmarke</title>
+  <meta name="description" content="Geteilter Wegpunkt aus der Wegmarke GPS Tracker-App.">
+  
+  <!-- Open Graph Tags (WhatsApp, Telegram, etc.) -->
+  <meta property="og:title" content="Geteilter Wegpunkt - Wegmarke">
+  <meta property="og:description" content="Klicke hier, um Details, Fotos und den genauen Standort dieses Wegpunktes anzusehen.">
+  <meta property="og:image" content="../assets/images/og-waypoint.png">
+  <meta property="og:url" content="https://pascal0202re-ops.github.io/wegmarke-share-previews/waypoints/waypoint.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Wegmarke Previews">
+  
+  <!-- Styling -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    /* Premium visual enhancements */
+    .rating-badge {
+      display: inline-block;
+      background-color: #FFF9C4;
+      color: #F57F17;
+      padding: 2px 8px;
+      border-radius: 12px;
+      font-size: 11px;
+      font-weight: 700;
+      margin-left: 6px;
+      vertical-align: middle;
+      border: 1px solid #FBC02D;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    
+    <!-- App Header Link -->
+    <header class="app-header" style="cursor: pointer;" onclick="window.location.href='../index.html'">
+      <div class="app-logo">
+        <svg viewBox="0 0 100 100" width="36" height="36" style="display:block;">
+          <defs>
+            <linearGradient id="forestGrad4" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#2E7D32" />
+              <stop offset="100%" stop-color="#1B5E20" />
+            </linearGradient>
+            <linearGradient id="trailGrad4" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#81C784" />
+              <stop offset="100%" stop-color="#A5D6A7" />
+            </linearGradient>
+          </defs>
+          <circle cx="50" cy="50" r="46" fill="none" stroke="url(#forestGrad4)" stroke-width="3" />
+          <path d="M 22 70 L 42 35 L 56 60 L 46 70 Z" fill="url(#forestGrad4)" opacity="0.85" />
+          <path d="M 44 70 L 62 25 L 82 70 Z" fill="url(#forestGrad4)" />
+          <path d="M 50 82 C 42 80, 36 74, 46 66 C 56 58, 62 50, 54 44 C 50 42, 45 44, 42 46" fill="none" stroke="url(#trailGrad4)" stroke-width="5" stroke-linecap="round" />
+          <g transform="translate(42, 38) scale(0.7)">
+            <path d="M 0 -8 C -5 -8, -9 -4, -9 1 C -9 7, 0 16, 0 16 C 0 16, 9 7, 9 1 C 9 -4, 5 -8, 0 -8 Z" fill="#E53935" />
+            <circle cx="0" cy="0" r="3.5" fill="#FFFFFF" />
+          </g>
+        </svg>
+      </div>
+      <span class="app-name">Wegmarke</span>
+    </header>
+
+    <!-- Navigation Breadcrumb -->
+    <nav style="margin-bottom: 16px; font-size: 13px; font-weight: 600; display: flex; gap: 8px;">
+      <a href="../index.html" style="color: var(--text-muted);">Home</a>
+      <span style="color: var(--text-muted);">&gt;</span>
+      <span id="breadcrumb-name" style="color: var(--text);">Wegpunkt</span>
+    </nav>
+
+    <!-- Floating Promotion Banner for App -->
+    <div class="promo-bar">
+      <span class="promo-logo">📍</span>
+      <div class="promo-details">
+        <div class="promo-title">Live auf deinem Handy ansehen</div>
+        <div class="promo-subtitle">Routen aufzeichnen, Wegpunkte setzen, Favoriten markieren.</div>
+      </div>
+      <a href="#" id="promo-btn" class="promo-btn">App öffnen</a>
+    </div>
+
+    <!-- Main Waypoint Card -->
+    <div class="card">
+      <!-- Top Image Representation -->
+      <div class="media-container">
+        <img src="../assets/images/waypoint-photo.png" alt="Wegmarke Wegpunkt" class="media-image">
+        <span id="category-badge" class="badge">Wegmarke</span>
+      </div>
+
+      <!-- Card Body -->
+      <div class="card-body">
+        
+        <!-- Header Info -->
+        <div class="title-section">
+          <h1 class="item-title" id="waypoint-title">Lade Wegpunkt...</h1>
+          <div class="author-info">
+            <div class="avatar" id="avatar-letter">W</div>
+            <span>Geteilt von <strong id="author-name">Unbekannt</strong></span>
+            <span>&bull;</span>
+            <span id="created-date">June 2026</span>
+          </div>
+        </div>
+
+        <!-- Waypoint Stats Grid -->
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-val" id="stat-rating">-</div>
+            <div class="stat-lbl">Bewertung</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-val" id="stat-lat">0.0000</div>
+            <div class="stat-lbl">Breitengrad</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-val" id="stat-lon">0.0000</div>
+            <div class="stat-lbl">Längengrad</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-val" id="stat-category">Wegmarke</div>
+            <div class="stat-lbl">Kategorie</div>
+          </div>
+        </div>
+
+        <!-- Description -->
+        <p class="description-text" id="waypoint-description">
+          Lade Beschreibung...
+        </p>
+
+        <!-- Coordinates Info Block -->
+        <h3 class="section-subtitle">Standort-Details</h3>
+        <div style="background-color: var(--surface-hover); border: 1px solid var(--border); border-radius: var(--border-radius-sm); padding: 16px; margin-bottom: 24px;">
+          <div style="display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 8px;">
+            <span style="color: var(--text-muted); font-weight: 500;">Breitengrad:</span>
+            <span id="coord-lat" style="font-family: monospace; font-weight: 700; color: var(--text);">0.000000 N</span>
+          </div>
+          <div style="display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 8px;">
+            <span style="color: var(--text-muted); font-weight: 500;">Längengrad:</span>
+            <span id="coord-lon" style="font-family: monospace; font-weight: 700; color: var(--text);">0.000000 E</span>
+          </div>
+          <div id="address-row" style="display: none; justify-content: space-between; font-size: 13px;">
+            <span style="color: var(--text-muted); font-weight: 500; min-width: 80px;">Adresse:</span>
+            <span id="coord-address" style="font-family: var(--font-body); font-weight: 600; color: var(--text); text-align: right;">-</span>
+          </div>
+        </div>
+
+        <!-- Action Buttons Group -->
+        <div class="btn-group">
+          <!-- App deep link -->
+          <a href="#" id="app-btn" class="btn btn-primary">
+            <span>📲</span> In Wegmarke App öffnen
+          </a>
+          <!-- Navigate with Google Maps -->
+          <a href="#" id="maps-btn" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <span>🗺️</span> In Google Maps navigieren
+          </a>
+          <!-- Copy link button -->
+          <button class="btn btn-secondary" data-action="share-link">
+            <span>🔗</span> Link kopieren
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Back to portal link -->
+    <div style="text-align: center; margin-top: 16px;">
+      <a href="../index.html" style="font-size: 14px; font-weight: 700;">&larr; Alle geteilten Punkte ansehen</a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer-text">
+      Geteilt via Wegmarke GPS Tracker. Zeichne deine Routen offline auf und schone den Akku.
+    </footer>
+
+  </div>
+
+  <script src="../assets/js/main.js"></script>
+  <script>
+    // Extract query parameters and populate the page dynamically
+    document.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      const lat = parseFloat(params.get('lat')) || 0.0;
+      const lng = parseFloat(params.get('lng')) || 0.0;
+      const title = params.get('title') || 'Wegpunkt';
+      const description = params.get('description') || 'Keine Beschreibung vorhanden.';
+      const hasPhoto = params.get('photo') === 'true';
+
+      // Update page title
+      document.title = title + ' - Wegmarke Wegpunkt';
+
+      // Update breadcrumb
+      document.getElementById('breadcrumb-name').textContent = title;
+
+      // Update headers & description
+      document.getElementById('waypoint-title').textContent = title;
+      document.getElementById('waypoint-description').textContent = description;
+
+      // Update categories & badge
+      document.getElementById('category-badge').textContent = 'Wegmarke';
+      document.getElementById('stat-category').textContent = 'Wegmarke';
+
+      // Update shared_by / Author
+      document.getElementById('author-name').textContent = 'Wegmarke-Nutzer';
+      document.getElementById('avatar-letter').textContent = 'W';
+
+      // Format date
+      const dt = new Date();
+      const options = { day: 'numeric', month: 'long', year: 'numeric' };
+      document.getElementById('created-date').textContent = dt.toLocaleDateString('de-DE', options);
+
+      // Update stats grid
+      document.getElementById('stat-lat').textContent = lat.toFixed(6);
+      document.getElementById('stat-lon').textContent = lng.toFixed(6);
+      document.getElementById('stat-rating').textContent = 'Keine';
+
+      // Update detail section coordinates
+      document.getElementById('coord-lat').textContent = `${lat.toFixed(6)}° N`;
+      document.getElementById('coord-lon').textContent = `${lng.toFixed(6)}° E`;
+      document.getElementById('address-row').style.display = 'none';
+
+      // Construct maps URL
+      const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${lat},${lng}`;
+      document.getElementById('maps-btn').href = mapsUrl;
+
+      // Construct base64 payload for app deep link
+      const shareDataObj = {
+        note: description,
+        categories: ['Wegmarke'],
+        latitude: lat,
+        longitude: lng,
+        timestamp: new Date().toISOString(),
+        address: null,
+        shared_by: 'Wegmarke Link',
+        has_photo: hasPhoto,
+        photos_base64: []
+      };
+
+      // UTF-8 safe base64 encoding
+      const jsonStr = JSON.stringify(shareDataObj);
+      const base64Payload = btoa(unescape(encodeURIComponent(jsonStr)));
+      const deepLinkUrl = `wegmarke://share?data=${base64Payload}`;
+      
+      document.getElementById('app-btn').href = deepLinkUrl;
+      document.getElementById('promo-btn').href = deepLinkUrl;
+    });
+  </script>
+</body>
+</html>
